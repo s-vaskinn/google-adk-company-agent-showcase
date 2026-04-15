@@ -6,7 +6,7 @@ I created it as minimal as possible to so that it does not require a lot of prev
 
 # Description of project
 
-The project conain 2 agent using google large language models (llm). It is the lightweight gemini-2.5-flash language model. You make make use it up to a limit for free.
+The project conain 2 agent using google large language models (llm). It is the lightweight gemini-2.5-flash language model. You make make use it up to a limit for free. Note that the credits are used very fast so you might hit the limit and have to wait to the next day to do more testing.
 
 ## Project Folder Structure
 
