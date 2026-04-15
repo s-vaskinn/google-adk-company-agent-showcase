@@ -1,0 +1,62 @@
+[
+    {
+        "name": "Tech Innovators Inc.",
+        "orgnumber": 156667712,
+        "prequalified_loan": false,
+        "current_loan_amount": 0
+    },
+    {
+        "name": "Green Energy Solutions",
+        "orgnumber": 256667723,
+        "prequalified_loan": false,
+        "current_loan_amount": 0
+    },
+    {
+        "name": "Urban Builders AS",
+        "orgnumber": 356667734,
+        "prequalified_loan": true,
+        "current_loan_amount": 1000000
+    },
+    {
+        "name": "Smart Retail Group",
+        "orgnumber": 456667745,
+        "prequalified_loan": true,
+        "current_loan_amount": 250000
+    },
+    {
+        "name": "FinTech Dynamics",
+        "orgnumber": 556667756,
+        "prequalified_loan": false,
+        "current_loan_amount": 0
+    },
+    {
+        "name": "Agro Supplies AB",
+        "orgnumber": 656667767,
+        "prequalified_loan": false,
+        "current_loan_amount": 0
+    },
+    {
+        "name": "Logistics Masters",
+        "orgnumber": 756667778,
+        "prequalified_loan": false,
+        "current_loan_amount": 0
+    },
+    {
+        "name": "MediCare Solutions",
+        "orgnumber": 856667789,
+        "prequalified_loan": false,
+        "current_loan_amount": 0
+    },
+    {
+        "name": "EduTech Partners",
+        "orgnumber": 956667790,
+        "prequalified_loan": false,
+        "current_loan_amount": 0
+    },
+    {
+        "name": "Creative Studios",
+        "orgnumber": 156667701,
+        "prequalified_loan": true,
+        "current_loan_amount": 0
+    }
+]
