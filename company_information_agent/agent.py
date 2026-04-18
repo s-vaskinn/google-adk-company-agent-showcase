@@ -1,5 +1,5 @@
 # Used to create an agent that can perform tasks related to company information and loan interest rate suggestions
-from google.adk.agents.llm_agent import Agent 
+from google.adk.agents import Agent 
 # Used to read the companies.json file and parse its contents as a Python dictionary
 import json 
 # Used to construct file paths in a way that works across different operating systems
